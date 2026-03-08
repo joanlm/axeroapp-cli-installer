@@ -3,7 +3,7 @@
 # axeroapp installer
 #
 # Usage:
-#   curl -fsSL https://raw.githubusercontent.com/joanlm/axeroapp-cli-installer/main/install.sh | bash
+#   curl -fsSL https://raw.githubusercontent.com/Axero-Holdings-LLC/axeroapp-cli-installer/main/install.sh | bash
 #
 # Or download and run:
 #   bash install.sh
@@ -11,7 +11,7 @@
 set -euo pipefail
 
 # ===== Config =====
-REPO="joanlm/axeroapp-cli"
+REPO="Axero-Holdings-LLC/axeroapp-cli"
 INSTALL_DIR="${INSTALL_DIR:-$HOME/.local/bin}"
 BINARY_NAME="axeroapp"
 # ==================

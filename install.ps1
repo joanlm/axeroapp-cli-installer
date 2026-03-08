@@ -2,7 +2,7 @@
 # axeroapp installer for Windows
 #
 # Usage (PowerShell):
-#   irm https://raw.githubusercontent.com/joanlm/axeroapp-cli-installer/main/install.ps1 | iex
+#   irm https://raw.githubusercontent.com/Axero-Holdings-LLC/axeroapp-cli-installer/main/install.ps1 | iex
 #
 # Or download and run:
 #   .\install.ps1
@@ -12,7 +12,7 @@ function Install-Axeroapp {
     $ErrorActionPreference = "Stop"
 
     # ===== Config =====
-    $GithubRepo = "joanlm/axeroapp-cli"
+    $GithubRepo = "Axero-Holdings-LLC/axeroapp-cli"
     $InstallDir = "$env:LOCALAPPDATA\axeroapp"
     $BinaryName = "axeroapp-windows-x64.exe"
     # ==================

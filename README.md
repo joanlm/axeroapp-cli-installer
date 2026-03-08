@@ -1,25 +1,25 @@
 # axeroapp CLI Installer
 
-One-command installer for [axeroapp](https://github.com/joanlm/axeroapp-cli), the CLI tool for developing Axero Apps.
+One-command installer for [axeroapp](https://github.com/Axero-Holdings-LLC/axeroapp-cli), the CLI tool for developing Axero Apps.
 
 ## Installation
 
 ### macOS / Linux
 
 ```bash
-curl -fsSL https://raw.githubusercontent.com/joanlm/axeroapp-cli-installer/main/install.sh | bash
+curl -fsSL https://raw.githubusercontent.com/Axero-Holdings-LLC/axeroapp-cli-installer/main/install.sh | bash
 ```
 
 ### Windows (PowerShell)
 
 ```powershell
-irm https://raw.githubusercontent.com/joanlm/axeroapp-cli-installer/main/install.ps1 | iex
+irm https://raw.githubusercontent.com/Axero-Holdings-LLC/axeroapp-cli-installer/main/install.ps1 | iex
 ```
 
 ### Windows (Git Bash)
 
 ```bash
-curl -fsSL https://raw.githubusercontent.com/joanlm/axeroapp-cli-installer/main/install.sh | bash
+curl -fsSL https://raw.githubusercontent.com/Axero-Holdings-LLC/axeroapp-cli-installer/main/install.sh | bash
 ```
 
 ## What the installer does
